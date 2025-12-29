@@ -16,4 +16,3 @@ Used:
 - Dataset: CIFAR-10 (from torchvision.datasets)
 - Libraries: torch, torchvision, matplotlib, numpy, PIL
 
-All code is simple and easy to follow. See the notebook for details.
