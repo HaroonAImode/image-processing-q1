@@ -1,4 +1,4 @@
-# AI2822 – Programming for AI
+# Programming for AI
 
 Assignment #03 – Image Preprocessing
 
